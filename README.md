@@ -1,4 +1,4 @@
-# API da Floricultura Flor da Idade
+# API da Floricultura Flor e Cultura
 
 **Disciplina:** Desenvolvimento WEB — UEPB, Campus V (Tecnologia em Análise e Desenvolvimento de Sistemas)
 **Professor:** Prof. Dr. Gabriel de Sá
