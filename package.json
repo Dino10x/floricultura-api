@@ -1,0 +1,16 @@
+{
+  "name": "floricultura-api",
+  "version": "1.0.0",
+  "description": "API back-end de uma floricultura - Atividade Final de Desenvolvimento WEB (UEPB)",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.1.0"
+  }
+}

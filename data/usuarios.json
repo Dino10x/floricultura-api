@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "nome": "Integrante Um da Silva",
+    "email": "integrante1@email.com",
+    "senha": "1234"
+  },
+  {
+    "id": 2,
+    "nome": "Integrante Dois Souza",
+    "email": "integrante2@email.com",
+    "senha": "1234"
+  }
+]

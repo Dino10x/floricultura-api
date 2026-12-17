@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pétala Viva - Floricultura</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Gloock&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="topo">
+        <h1>Pétala Viva</h1>
+        <p id="sessao">Você não está logado.</p>
+    </header>
+
+    <main class="pagina">
+        <section aria-labelledby="titulo-catalogo">
+            <h2 id="titulo-catalogo">Catálogo de flores</h2>
+            <div id="catalogo" class="catalogo"></div>
+            <p id="msg-catalogo" class="msg" role="status"></p>
+        </section>
+
+        <aside class="painel">
+            <div class="abas" role="tablist">
+                <button type="button" role="tab" class="aba ativa" data-alvo="painel-flor">Flor</button>
+                <button type="button" role="tab" class="aba" data-alvo="painel-login">Entrar</button>
+                <button type="button" role="tab" class="aba" data-alvo="painel-usuario">Criar conta</button>
+            </div>
+
+            <form id="form-flor" class="form" data-painel="painel-flor">
+                <h3 id="titulo-form-flor">Cadastrar flor</h3>
+                <input type="hidden" id="flor-id">
+
+                <label for="flor-nome">Nome</label>
+                <input type="text" id="flor-nome" required>
+
+                <label for="flor-preco">Preço (R$)</label>
+                <input type="number" id="flor-preco" step="0.01" required>
+
+                <label for="flor-ocasiao">Ocasião</label>
+                <select id="flor-ocasiao" required>
+                    <option value="aniversario">Aniversário</option>
+                    <option value="casamento">Casamento</option>
+                    <option value="namorados">Dia dos Namorados</option>
+                    <option value="maes">Dia das Mães</option>
+                    <option value="funeral">Funeral</option>
+                    <option value="decoracao">Decoração</option>
+                </select>
+
+                <label for="flor-durabilidade">Durabilidade (dias)</label>
+                <input type="number" id="flor-durabilidade" step="1" required>
+
+                <label for="flor-descricao">Descrição</label>
+                <textarea id="flor-descricao" rows="3"></textarea>
+
+                <div class="acoes">
+                    <button type="submit" id="btn-salvar-flor">Cadastrar flor</button>
+                    <button type="button" id="btn-cancelar" class="secundario" hidden>Cancelar edição</button>
+                </div>
+                <p id="msg-flor" class="msg" role="status"></p>
+            </form>
+
+            <form id="form-login" class="form" data-painel="painel-login" hidden>
+                <h3>Entrar</h3>
+                <label for="login-email">E-mail</label>
+                <input type="email" id="login-email" required>
+                <label for="login-senha">Senha</label>
+                <input type="password" id="login-senha" required>
+                <div class="acoes">
+                    <button type="submit">Entrar</button>
+                    <button type="button" id="btn-sair" class="secundario">Sair</button>
+                </div>
+                <p id="msg-login" class="msg" role="status"></p>
+            </form>
+
+            <form id="form-usuario" class="form" data-painel="painel-usuario" hidden>
+                <h3>Criar conta</h3>
+                <label for="usuario-nome">Nome</label>
+                <input type="text" id="usuario-nome" required>
+                <label for="usuario-email">E-mail</label>
+                <input type="text" id="usuario-email" required>
+                <label for="usuario-senha">Senha (mínimo 4 caracteres)</label>
+                <input type="password" id="usuario-senha" required>
+                <div class="acoes">
+                    <button type="submit">Criar conta</button>
+                </div>
+                <p id="msg-usuario" class="msg" role="status"></p>
+            </form>
+        </aside>
+    </main>
+</body>
+</html>

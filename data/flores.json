@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "nome": "Buquê de Rosas Vermelhas",
+    "preco": 89.9,
+    "ocasiao": "namorados",
+    "diasDurabilidade": 7,
+    "descricao": "12 rosas colombianas com folhagem e embalagem kraft."
+  },
+  {
+    "id": 2,
+    "nome": "Vaso de Orquídea Phalaenopsis",
+    "preco": 129,
+    "ocasiao": "aniversario",
+    "diasDurabilidade": 30,
+    "descricao": "Orquídea branca com duas hastes florais, vaso de cerâmica."
+  },
+  {
+    "id": 3,
+    "nome": "Arranjo de Girassóis",
+    "preco": 64.5,
+    "ocasiao": "decoracao",
+    "diasDurabilidade": 8,
+    "descricao": "Seis girassóis em vaso de vidro."
+  },
+  {
+    "id": 4,
+    "nome": "Coroa de Lírios Brancos",
+    "preco": 240,
+    "ocasiao": "funeral",
+    "diasDurabilidade": 5,
+    "descricao": "Coroa de lírios e crisântemos brancos, 80 cm."
+  }
+]
