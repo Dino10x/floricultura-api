@@ -1,4 +1,4 @@
-# 🌸 API da Floricultura Pétala Viva
+# API da Floricultura Flor da Idade
 
 **Disciplina:** Desenvolvimento WEB — UEPB, Campus V (Tecnologia em Análise e Desenvolvimento de Sistemas)
 **Professor:** Prof. Dr. Gabriel de Sá
@@ -7,9 +7,8 @@
 
 ## Integrantes
 
-- Nome Completo do Integrante 1
-- Nome Completo do Integrante 2
-- Nome Completo do Integrante 3
+- Adriel Marreiro da Rocha
+- Ana Isabel Marreiro
 
 > Todos os integrantes estão cadastrados em `data/usuarios.json`.
 

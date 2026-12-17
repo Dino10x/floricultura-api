@@ -8,7 +8,7 @@ const cors = require('cors');
 const fs = require('fs');
 const path = require('path');
 
-const NOME_PROJETO = 'Floricultura Pétala Viva - Grupo 01'; // <-- TROQUE pelo nome do seu grupo
+const NOME_PROJETO = 'Floricultura Flor da Idade'; // <-- TROQUE pelo nome do seu grupo
 const app = express();
 const port = 3000;
 
