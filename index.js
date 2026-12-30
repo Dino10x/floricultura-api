@@ -8,7 +8,7 @@ const cors = require('cors');
 const fs = require('fs');
 const path = require('path');
 
-const NOME_PROJETO = 'Floricultura Flor e Cultura'; // <-- TROQUE pelo nome do seu grupo
+const NOME_PROJETO = 'Floricultura Flor de Cerejeira'; 
 const app = express();
 const port = 3000;
 

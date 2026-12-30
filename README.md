@@ -1,4 +1,4 @@
-# API da Floricultura Flor e Cultura
+# API da Floricultura Flor de Cerejeira
 
 **Disciplina:** Desenvolvimento WEB — UEPB, Campus V (Tecnologia em Análise e Desenvolvimento de Sistemas)
 **Professor:** Prof. Dr. Gabriel de Sá
@@ -25,7 +25,7 @@ Além de `id`, `nome` e `preco`, cada flor possui:
 ## Como rodar
 
 ```bash
-git clone <LINK-DO-REPOSITORIO>
+git clone https://github.com/Dino10x/floricultura-api.git
 cd floricultura-api
 npm install
 npm start

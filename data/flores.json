@@ -30,5 +30,13 @@
     "ocasiao": "funeral",
     "diasDurabilidade": 5,
     "descricao": "Coroa de lírios e crisântemos brancos, 80 cm."
+  },
+  {
+    "id": 5,
+    "nome": "Buquê de Margaridas",
+    "preco": 45.9,
+    "ocasiao": "maes",
+    "diasDurabilidade": 6,
+    "descricao": ""
   }
 ]
